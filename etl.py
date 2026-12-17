@@ -4,3 +4,4 @@ shipping_fee = 50
 =======
 discount = 0.05
 >>>>>>> feature/discount
+debug = True
